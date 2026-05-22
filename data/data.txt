@@ -1,0 +1,1 @@
+本研究在 CAMUS 与 EchoNet-Dynamic 公开数据集上进行验证。
